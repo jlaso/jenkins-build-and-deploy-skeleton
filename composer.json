@@ -2,7 +2,7 @@
     "require": {
         "symfony/yaml": "^3.0",
         "symfony/finder" :  "2.3.x-dev",
-        "symfony/config":   "2.*",
+        "symfony/config":   "8.*",
         "symfony/console":  "2.5"
     },
     "autoload": {
